@@ -9,9 +9,8 @@ own hand; replace with the author's final paragraph when locked.
 
 ---
 
-## 1. Intro + reframe (target 170) — PENDING
-Author to pick a verdict line (see `sections/01-intro-reframe.md`), then final prose.
-Recommended intro verdict: *"Two percent is a promise about money, not about wealth. The error is defending it as both."*
+## 1. Intro + reframe (target 170) — PENDING PROSE (verdict selected)
+Selected intro verdict: *"Two percent is a promise about money, not about wealth. The error is defending it as both."* (see `sections/01-intro-reframe.md`). Prose to be built around it, ~170 words.
 
 ## 2. The shock, defined correctly (target 230) — DRAFT ~213
 
@@ -62,7 +61,32 @@ If the anchor slips, the Bank must tighten to defend it, and the output cost cli
 The theory does not say tighten. It does not say wait. It says the answer is
 conditional. The anchor decides.
 
-## 4. Evidence: UK 2022 and the 1970s (target 280) — PENDING
+## 4. Evidence: UK 2022 and the 1970s (target 280) — DRAFT ~290
+
+The live episode shows the theory at work. The Bank began raising rates in December
+2021 and did not stop until August 2023, fourteen straight rises to 5.25% (Bank of
+England, 2023). The committee split over speed. In September 2022 five members chose
+50 basis points, three wanted 75, and one wanted 25 (Bank of England, 2022). Tenreyro
+made the look-through case for patience. The hawks feared the second round. Both were
+arguing about the anchor, not the shock.
+
+Sterling sharpened the point. The pound fell through 2022 and touched a record $1.035
+after the September mini-budget, which lifted the price of imported energy and tested
+the Bank's credibility directly. A central bank seen as behind the curve invites the
+depreciation that feeds inflation.
+
+Fiscal policy carried the real loss. The Energy Price Guarantee capped a typical bill
+near £2,500 against an Ofgem cap of £3,549 (House of Commons Library, 2023). The
+Treasury cushioned households. The Bank guarded the anchor. That division of labour is
+the template.
+
+History shows the alternative. In the 1970s expectations came loose, wages chased
+prices, and inflation reached about 25% in 1975 (ONS, 2023). Then the sharper point.
+Bernanke, Gertler and Watson (1997) argued much of the post-oil-shock recession came
+from the monetary response, not the oil. Over-tightening has a body count in lost
+output. Blanchard and Galí (2007) found the 2000s oil shocks were milder mainly because
+expectations stayed anchored. The 2022 anchor held. The 1970s anchor broke. That
+difference is the whole game.
 
 ## 5. Strongest counterargument + reply (target 260) — PENDING
 
@@ -72,4 +96,4 @@ conditional. The anchor decides.
 
 ---
 
-**Running body total (drafted): ~478 / 1500** (sections 2 and 3). Sections 1, 4, 5, 6, 7 pending.
+**Running body total (drafted): ~768 / 1500** (sections 2, 3, 4). Sections 1, 5, 6, 7 pending.

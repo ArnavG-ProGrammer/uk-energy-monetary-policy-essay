@@ -29,11 +29,11 @@ response scaled to the wrong problem.
 
 Policy chooses the mix of coins 2 and 3; it cannot spend down coin 1.
 
-## Candidate verdict lines (author to pick)
-1. "The shock's cost is set the day prices rise. Policy decides who pays it, not whether."
-2. "The Bank cannot make Britain richer. It can only stop the country paying for the same barrel twice."
-3. "Two percent is a promise about money, not about wealth. The error is defending it as both." — *recommended for intro*
-4. "A central bank cannot repeal a terms-of-trade loss. It can only keep that loss from teaching everyone to expect the next one." — *most Reis-flavoured; option to open Section 3*
+## Candidate verdict lines
+1. "The shock's cost is set the day prices rise. Policy decides who pays it, not whether." — reserve/spare.
+2. "The Bank cannot make Britain richer. It can only stop the country paying for the same barrel twice." — **reserved to close §6 (recommendation).**
+3. **"Two percent is a promise about money, not about wealth. The error is defending it as both." — SELECTED for the intro thesis.** States the reframe in one line and names the specific error.
+4. "A central bank cannot repeal a terms-of-trade loss. It can only keep that loss from teaching everyone to expect the next one." — most Reis-flavoured; **reserved to open/close the §3 theory (anchor) discussion.**
 
 ## Final prose
-_[pending — author picks the verdict line, then this gets written to ~170 words]_
+_[pending — build the ~170-word intro around selected verdict #3.]_

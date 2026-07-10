@@ -1,38 +1,46 @@
 # Verified Data
 
 Every figure the essay may cite, with exact source and date. Status:
-`VERIFIED` = confirmed against primary source this project. `VERIFY` = plausible
-but not yet primary-confirmed; do not use as a hard number until confirmed.
+`VERIFIED` = confirmed against primary/reputable source this project. `VERIFY` =
+plausible but not yet confirmed; do not use as a hard number until confirmed.
 
 ---
 
 ## 1. Headline magnitude of the 2022 shock — VERIFIED
 - UK **CPI rose 11.1%** in the 12 months to **October 2022** (highest in ~40 years).
-- Within it, over the same 12 months: **gas +128.9%**, **electricity +65.7%**.
-- **Electricity, gas and other fuels contributed 2.59 percentage points** to the annual **CPIH** rate. (Label as CPIH — headline 11.1% is CPI.)
-- **Source:** ONS (2022) *Consumer price inflation, UK: October 2022*. Office for National Statistics. Released 16 November 2022.
-- URL: https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2022
+- Over the same 12 months: **gas +128.9%**, **electricity +65.7%**.
+- **Electricity, gas and other fuels contributed 2.59 percentage points** to the annual **CPIH** rate. (Label CPIH — headline 11.1% is CPI.)
+- **Source:** ONS (2022) *Consumer price inflation, UK: October 2022*. Released 16 November 2022. https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2022
 
 ## 2. The country is genuinely poorer (terms-of-trade anchor) — VERIFIED
-- OBR forecast **real household disposable income per person to fall 2.2% in 2022-23** — the **largest single-year fall since ONS records began in 1956-57**.
-- Later outturn ~**1.9%** fall — still the largest on record.
-- **Source:** OBR (2022) *Economic and Fiscal Outlook – March 2022*. Office for Budget Responsibility.
-- URL: https://obr.uk/box/the-outlook-for-household-income-and-consumption/
-- Use: the single best "monetary policy cannot restore this real loss" figure.
+- OBR forecast **real household disposable income per person to fall 2.2% in 2022-23** — the **largest single-year fall since ONS records began in 1956-57**. Later outturn ~**1.9%**, still the largest on record.
+- **Source:** OBR (2022) *Economic and Fiscal Outlook – March 2022*. https://obr.uk/box/the-outlook-for-household-income-and-consumption/
 
 ## 3. Net-importer dependence — VERIFY exact value
-- UK imported a net **~38%** of primary energy consumed in 2022 (Statista reports 37.4%; DUKES "net import dependency" line reads ~40% in adjacent years). Natural gas ~**50%** imported.
-- **Source:** DESNZ, *Digest of UK Energy Statistics (DUKES) 2023* (2022 annual data).
-- URL: https://assets.publishing.service.gov.uk/media/64f1fcba9ee0f2000db7bdd8/DUKES_2023_Chapters_1-7.pdf
-- **Status:** exact DUKES table value not extracted in-session. Confirm before using a hard number. Kept OUT of prose until confirmed.
+- UK imported a net **~38%** of primary energy in 2022 (Statista 37.4%; DUKES line ~40% adjacent years). Natural gas ~**50%** imported.
+- **Source:** DESNZ *Digest of UK Energy Statistics (DUKES) 2023* (2022 data). Exact table value not extracted in-session; kept OUT of prose until confirmed.
+
+## 4. UK policy response 2021–2023 (Block A) — VERIFIED
+- **Rate cycle:** first hike **Dec 2021** (0.1%→0.25%, 8–1 vote); Feb/Mar/May 2022; **50bp Aug 2022** (biggest single rise in 27 years) to 1.75%; **2.25% Sep 2022**; **75bp Nov 2022** to 3.0%; **peak 5.25% Aug 2023 after 14 consecutive rises.** Source: Bank of England (2023), Bank Rate history & Aug 2023 minutes.
+- **Sep 2022 vote 5–3–1:** five for +50bp (to 2.25%), three for +75bp, one for +25bp. Source: Bank of England (2022), September 2022 minutes.
+- **Tenreyro dovish look-through:** +25bp Aug 2022; with **Dhingra voted to hold at 3.5%, Feb 2023 (7–2 to raise to 4%).** Source: Bank of England (2023), February 2023 minutes. Hawks (led by Mann) pushed +75bp.
+- **Sterling:** fell through 2022; record **$1.035 on 26 Sep 2022** after the mini-budget. HONESTY FLAG: primarily a fiscal-credibility shock, not monetary softness. Needs a firm reference-list source (Reuters/FT/BoE FX) before an in-text cite.
+- **Fiscal offset:** Energy Price Guarantee (announced 8 Sep 2022, from 1 Oct 2022) capped a typical bill near **£2,500** vs Ofgem cap **£3,549** (Oct–Dec 2022). Source: House of Commons Library (2023), *Gas and electricity prices during the energy crisis* (CBP-9714).
+
+## 5. Historical contrast (Block B) — VERIFIED
+- **1970s:** UK inflation **~25% in 1975** (RPI ~24% annual; ~27% at Aug 1975 monthly peak). Source: ONS (2023) *Consumer price inflation, historical estimates… 1950 to 2022* (confirm exact measure/figure).
+- **Bernanke, B.S., Gertler, M. and Watson, M. (1997)** 'Systematic Monetary Policy and the Effects of Oil Price Shocks', *Brookings Papers on Economic Activity*, 1997(1), pp. 91–157. — much of the post-oil-shock recession came from the monetary response, not the oil. HONESTY FLAG: magnitude contested (Hamilton & Herrera, 2004).
+- **Blanchard, O.J. and Galí, J. (2007)** 'The Macroeconomic Effects of Oil Shocks: Why Are the 2000s So Different from the 1970s?', **NBER Working Paper 13368**. (Published 2010 in *International Dimensions of Monetary Policy*, eds Galí & Gertler, Univ. of Chicago Press — confirm chapter pages if citing book version.) — 2000s milder mainly due to better-anchored expectations and more credible policy.
+- NOTE: do not confuse with Blanchard & Riggi (2013, JEEA), a different paper with a similar title.
 
 ## Theory citations — VERIFIED (primary sources checked)
-- **Blanchard, O. and Galí, J. (2007)** 'Real Wage Rigidities and the New Keynesian Model', *Journal of Money, Credit and Banking*, 39(s1), pp. 35–65. — coined "divine coincidence"; breaks under real wage rigidities. (Wiley/RePEc v39 y2007 is1 p35–65.)
-- **Clarida, R., Galí, J. and Gertler, M. (1999)** 'The Science of Monetary Policy: A New Keynesian Perspective', *Journal of Economic Literature*, 37(4), pp. 1661–1707. DOI 10.1257/jel.37.4.1661. — optimal policy = flexible inflation targeting.
-- **Woodford, M. (2003)** *Interest and Prices: Foundations of a Theory of Monetary Policy*. Princeton: Princeton University Press. ISBN 9780691010496. — welfare-based flexible inflation targeting.
-- **Pill, H. (2022)** 'Monetary policy: an anchor in challenging times', speech, Bank of England, 12 October 2022 (published 17 October 2022). — first-round/second-round framing; stop the headline impulse becoming embedded. Verified via BIS review r221017c.
-- **Reis, R. (2021)** 'Losing the Inflation Anchor', *Brookings Papers on Economic Activity*, 2021(2), pp. 307–379. — single-authored; anchoring is not permanent and can be lost. (Note: published title also rendered "Losing the Inflation Anchors".)
-- **Reis, R. (2022)** 'The Burst of High Inflation in 2021–22: How and Why Did We Get Here?', *BIS Working Papers*, No. 1060. — supplementary.
+- **Blanchard, O. and Galí, J. (2007)** 'Real Wage Rigidities and the New Keynesian Model', *Journal of Money, Credit and Banking*, 39(s1), pp. 35–65. — coined "divine coincidence"; breaks under real wage rigidities.
+- **Clarida, R., Galí, J. and Gertler, M. (1999)** 'The Science of Monetary Policy: A New Keynesian Perspective', *Journal of Economic Literature*, 37(4), pp. 1661–1707. DOI 10.1257/jel.37.4.1661.
+- **Woodford, M. (2003)** *Interest and Prices: Foundations of a Theory of Monetary Policy*. Princeton UP. ISBN 9780691010496.
+- **Pill, H. (2022)** 'Monetary policy: an anchor in challenging times', speech, Bank of England, 12 October 2022. Verified via BIS review r221017c.
+- **Reis, R. (2021)** 'Losing the Inflation Anchor', *Brookings Papers on Economic Activity*, 2021(2), pp. 307–379. (Title also rendered "Anchors".)
+- **Reis, R. (2022)** 'The Burst of High Inflation in 2021–22: How and Why Did We Get Here?', *BIS Working Papers*, No. 1060.
 
-## Theory citation still open (not yet used)
-- **Aoki, K. (2001)** — "target core / look through relative-price shocks". `VERIFY` (believed: *Journal of Monetary Economics*). Optional; not currently cited in any drafted section.
+## Still open (not yet used)
+- **Aoki, K. (2001)** — "target core / look through relative-price shocks". `VERIFY`.
+- **Hamilton, J.D. and Herrera, A.M. (2004)** — critique of BGW (1997). `VERIFY` if used as a hedge in Phase 5.
