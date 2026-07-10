@@ -26,8 +26,13 @@ but not yet primary-confirmed; do not use as a hard number until confirmed.
 - URL: https://assets.publishing.service.gov.uk/media/64f1fcba9ee0f2000db7bdd8/DUKES_2023_Chapters_1-7.pdf
 - **Status:** exact DUKES table value not extracted in-session. Confirm before using a hard number. Kept OUT of prose until confirmed.
 
-## Theory citations (to confirm before use)
-- **Blanchard, O. and Galí, J. (2007)** — "divine coincidence" and its breakdown under cost-push shocks. `VERIFY full citation` (believed: *Journal of Money, Credit and Banking*, 39(s1)).
-- **Aoki (2001)** — optimal policy targets core / looks through relative-price shocks. `VERIFY` (believed: *Journal of Monetary Economics*). For Phase 3.
-- **Reis — "Losing the Inflation Anchor"** — anchor preservation as the core task; judge-relevant. `VERIFY authorship/year/venue` (believed: Brookings Papers, ~2021).
-- **Reis (2022)** — "The Burst of High Inflation in 2021–22…" `VERIFY exact title/venue`.
+## Theory citations — VERIFIED (primary sources checked)
+- **Blanchard, O. and Galí, J. (2007)** 'Real Wage Rigidities and the New Keynesian Model', *Journal of Money, Credit and Banking*, 39(s1), pp. 35–65. — coined "divine coincidence"; breaks under real wage rigidities. (Wiley/RePEc v39 y2007 is1 p35–65.)
+- **Clarida, R., Galí, J. and Gertler, M. (1999)** 'The Science of Monetary Policy: A New Keynesian Perspective', *Journal of Economic Literature*, 37(4), pp. 1661–1707. DOI 10.1257/jel.37.4.1661. — optimal policy = flexible inflation targeting.
+- **Woodford, M. (2003)** *Interest and Prices: Foundations of a Theory of Monetary Policy*. Princeton: Princeton University Press. ISBN 9780691010496. — welfare-based flexible inflation targeting.
+- **Pill, H. (2022)** 'Monetary policy: an anchor in challenging times', speech, Bank of England, 12 October 2022 (published 17 October 2022). — first-round/second-round framing; stop the headline impulse becoming embedded. Verified via BIS review r221017c.
+- **Reis, R. (2021)** 'Losing the Inflation Anchor', *Brookings Papers on Economic Activity*, 2021(2), pp. 307–379. — single-authored; anchoring is not permanent and can be lost. (Note: published title also rendered "Losing the Inflation Anchors".)
+- **Reis, R. (2022)** 'The Burst of High Inflation in 2021–22: How and Why Did We Get Here?', *BIS Working Papers*, No. 1060. — supplementary.
+
+## Theory citation still open (not yet used)
+- **Aoki, K. (2001)** — "target core / look through relative-price shocks". `VERIFY` (believed: *Journal of Monetary Economics*). Optional; not currently cited in any drafted section.
