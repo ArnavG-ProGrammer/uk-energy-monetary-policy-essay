@@ -19,13 +19,13 @@ Private working repository. Economics essay prize (Reis-judged).
 | 3 | Theory: why the tradeoff exists | 300 | draft ~265, citations verified |
 | 4 | Evidence: UK 2022 and the 1970s | 280 | draft ~290, facts verified |
 | 5 | Strongest counterargument + reply | 260 | draft ~245, citations verified |
-| 6 | The recommendation, stated directly | 200 | pending |
+| 6 | The recommendation, stated directly | 200 | draft ~177, figure verified |
 | 7 | Close | 60 | pending |
-| | **Total** | **~1500** | ~1013 drafted |
+| | **Total** | **~1500** | ~1190 drafted |
 
 ## Repo layout
 - [`sections/`](sections/) — **one file per section** (notes + prose draft). This is where each section is developed.
-  - `01-intro-reframe.md`, `02-the-shock.md`, `03-theory.md`, `04-evidence.md`, `05-counterargument.md` (06–07 to come)
+  - `01-intro-reframe.md`, `02-the-shock.md`, `03-theory.md`, `04-evidence.md`, `05-counterargument.md`, `06-recommendation.md` (07 to come)
 - [`final-essay.md`](final-essay.md) — the assembled body in one place; author's final paragraphs replace the drafts here.
 - [`verified-data.md`](verified-data.md) — every statistic and citation with exact source; `VERIFY` flags on anything not yet primary-confirmed.
 - [`references.md`](references.md) — the Harvard reference list.

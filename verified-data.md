@@ -39,6 +39,10 @@ plausible but not yet confirmed; do not use as a hard number until confirmed.
 - **Mann, C.L. (2022)** 'Inflation expectations, inflation persistence, and monetary policy strategy', speech, Bank of England, September 2022 (53rd MMF Society annual conference). — real-world advocate of front-loaded, pre-emptive tightening. `VERIFY exact date`.
 - **De-anchoring signals for the state-contingent rule (real UK series, no citation needed beyond source):** wage growth = ONS Average Weekly Earnings; household/firm expectations = BoE/Ipsos Inflation Attitudes Survey and BoE Decision Maker Panel (DMP); market breakevens = 5-year, 5-year forward inflation from index-linked gilts.
 
+## 7. Distributional incidence (for §6 recommendation, point 4) — VERIFIED
+- Spending on **gas and electricity is 7% of disposable income for the poorest 10%** of households, versus **2% for the richest 10%** (early 2022). Shows the shock's incidence is distributional → a case for fiscal transfers, not rate cuts.
+- **Source:** ONS (2022) *Energy prices and their effect on households*, 1 February 2022. (Distinct from the Oct-2022 CPI bulletin — disambiguate as ONS 2022a/2022b in the reference list.)
+
 ## Theory citations — VERIFIED (primary sources checked)
 - **Blanchard, O. and Galí, J. (2007)** 'Real Wage Rigidities and the New Keynesian Model', *Journal of Money, Credit and Banking*, 39(s1), pp. 35–65. — coined "divine coincidence"; breaks under real wage rigidities.
 - **Clarida, R., Galí, J. and Gertler, M. (1999)** 'The Science of Monetary Policy: A New Keynesian Perspective', *Journal of Economic Literature*, 37(4), pp. 1661–1707. DOI 10.1257/jel.37.4.1661.

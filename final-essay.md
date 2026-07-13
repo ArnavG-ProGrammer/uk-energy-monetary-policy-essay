@@ -110,10 +110,33 @@ spread of expectations, not the mean. So the answer is not always look through, 
 always tighten. It is a rule keyed to observable signals, wage growth, expectations
 surveys, and market breakevens. Pre-empt the second round. Do not pre-empt the shock.
 
-## 6. The recommendation, stated directly (target 200) — PENDING
+## 6. The recommendation, stated directly (target 200) — DRAFT ~177
+
+So the answer is direct. Monetary policy should do four things.
+
+Look through the first-round effect. The energy jump is a shift in the level, not a
+lasting rate, and forcing it back to 2% on a short horizon buys a recession to correct
+arithmetic that will leave the index on its own.
+
+Condition the response on the second round. The trigger for forceful tightening is
+evidence that expectations are moving, wage settlements, survey measures, and market
+breakevens, not the headline print.
+
+Tolerate a temporary overshoot as the price of not over-tightening, and only while the
+anchor holds. Defend the target loudly. The anchor is the asset, and credibility is
+cheaper to keep than to rebuild.
+
+Leave living standards to fiscal policy. The loss is distributional, energy takes 7% of
+the poorest tenth's income against 2% of the richest (ONS, 2022), and a blunt aggregate
+rate cannot target it. Transfers can. Rates cannot.
+
+The Bank cannot make Britain richer. It can only stop the country paying for the same
+barrel twice.
 
 ## 7. Close (target 60) — PENDING
 
 ---
 
-**Running body total (drafted): ~1013 / 1500** (sections 2, 3, 4, 5). Sections 1, 6, 7 pending (budget to ~430 words).
+**Running body total (drafted): ~1190 / 1500** (sections 2, 3, 4, 5, 6). Sections 1 (~170) and 7 (~60) pending → projected ~1420, leaving ~80-word buffer.
+
+**Final-assembly to-do:** two ONS 2022 sources now exist (energy-incidence + CPI). Disambiguate in-text as (ONS, 2022a) / (ONS, 2022b); the §2 and §6 drafts currently read (ONS, 2022).

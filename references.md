@@ -15,7 +15,8 @@ primary/reputable source this project.
 - DESNZ (2023) *Digest of UK Energy Statistics (DUKES) 2023*. `VERIFY exact 2022 net-import figure`
 - House of Commons Library (2023) *Gas and electricity prices during the 'energy crisis' and beyond* (CBP-9714).
 - OBR (2022) *Economic and Fiscal Outlook – March 2022*. https://obr.uk/
-- ONS (2022) *Consumer price inflation, UK: October 2022*. Released 16 November 2022.
+- ONS (2022a) *Energy prices and their effect on households*, 1 February 2022. [gas + electricity as share of disposable income, poorest vs richest decile]
+- ONS (2022b) *Consumer price inflation, UK: October 2022*. Released 16 November 2022.
 - ONS (2023) *Consumer price inflation, historical estimates and recent trends, UK: 1950 to 2022*. `VERIFY exact 1975 figure/measure`
 - Pill, H. (2022) 'Monetary policy: an anchor in challenging times', speech, Bank of England, 12 October 2022.
 - Reis, R. (2021) 'Losing the Inflation Anchor', *Brookings Papers on Economic Activity*, 2021(2), pp. 307–379.
