@@ -33,6 +33,12 @@ plausible but not yet confirmed; do not use as a hard number until confirmed.
 - **Blanchard, O.J. and Galí, J. (2007)** 'The Macroeconomic Effects of Oil Shocks: Why Are the 2000s So Different from the 1970s?', **NBER Working Paper 13368**. (Published 2010 in *International Dimensions of Monetary Policy*, eds Galí & Gertler, Univ. of Chicago Press — confirm chapter pages if citing book version.) — 2000s milder mainly due to better-anchored expectations and more credible policy.
 - NOTE: do not confuse with Blanchard & Riggi (2013, JEEA), a different paper with a similar title.
 
+## 6. Anchor-risk / counterargument literature (Block for §5) — VERIFIED
+- **Reis, R. (2021)** (see theory list) — used on BOTH sides: the anchor can be lost, and de-anchoring can appear in the *dispersion/tail* before the mean. Supports the objection's "invisibly" AND the reply's "watch the distribution."
+- **Coibion, O. and Gorodnichenko, Y. (2015)** 'Is the Phillips Curve Alive and Well after All? Inflation Expectations and the Missing Disinflation', *American Economic Journal: Macroeconomics*, 7(1), pp. 197–232. — households' short-run inflation expectations driven almost entirely by salient energy/petrol prices. `VERIFY exact pages`.
+- **Mann, C.L. (2022)** 'Inflation expectations, inflation persistence, and monetary policy strategy', speech, Bank of England, September 2022 (53rd MMF Society annual conference). — real-world advocate of front-loaded, pre-emptive tightening. `VERIFY exact date`.
+- **De-anchoring signals for the state-contingent rule (real UK series, no citation needed beyond source):** wage growth = ONS Average Weekly Earnings; household/firm expectations = BoE/Ipsos Inflation Attitudes Survey and BoE Decision Maker Panel (DMP); market breakevens = 5-year, 5-year forward inflation from index-linked gilts.
+
 ## Theory citations — VERIFIED (primary sources checked)
 - **Blanchard, O. and Galí, J. (2007)** 'Real Wage Rigidities and the New Keynesian Model', *Journal of Money, Credit and Banking*, 39(s1), pp. 35–65. — coined "divine coincidence"; breaks under real wage rigidities.
 - **Clarida, R., Galí, J. and Gertler, M. (1999)** 'The Science of Monetary Policy: A New Keynesian Perspective', *Journal of Economic Literature*, 37(4), pp. 1661–1707. DOI 10.1257/jel.37.4.1661.

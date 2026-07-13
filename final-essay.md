@@ -88,7 +88,27 @@ output. Blanchard and Galí (2007) found the 2000s oil shocks were milder mainly
 expectations stayed anchored. The 2022 anchor held. The 1970s anchor broke. That
 difference is the whole game.
 
-## 5. Strongest counterargument + reply (target 260) — PENDING
+## 5. Strongest counterargument + reply (target 260) — DRAFT ~245
+
+The strongest objection is that look-through is naive. Expectations can slip fast and
+quietly. Energy prices are the most visible prices households see, and Coibion and
+Gorodnichenko (2015) show they drive short-run expectations almost on their own. Reis
+(2021) adds the harder part: the anchor can loosen in the tail of expectations while
+the average still looks calm. By the time a wage-price spiral is confirmed in the data,
+it is too late and too dear to reverse. Mann (2022) drew the conclusion on the Committee
+itself. Tighten hard and early, because anchoring now means less tightening later. The
+asymmetry is real. Losing the anchor costs far more than guarding it.
+
+Concede all of it. Waiting for a confirmed spiral is indefensible.
+
+Then narrow. That case argues for pre-empting the signs of de-anchoring, not for
+tightening hard against the shock itself. Those are different targets. Blanket
+pre-emptive tightening pays a large output cost for a de-anchoring that may never come.
+Bernanke, Gertler and Watson (1997) found that is exactly how the oil-shock recessions
+were made. And the same Reis who warns the anchor can slip tells you where to watch: the
+spread of expectations, not the mean. So the answer is not always look through, and not
+always tighten. It is a rule keyed to observable signals, wage growth, expectations
+surveys, and market breakevens. Pre-empt the second round. Do not pre-empt the shock.
 
 ## 6. The recommendation, stated directly (target 200) — PENDING
 
@@ -96,4 +116,4 @@ difference is the whole game.
 
 ---
 
-**Running body total (drafted): ~768 / 1500** (sections 2, 3, 4). Sections 1, 5, 6, 7 pending.
+**Running body total (drafted): ~1013 / 1500** (sections 2, 3, 4, 5). Sections 1, 6, 7 pending (budget to ~430 words).
