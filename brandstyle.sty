@@ -1,0 +1,64 @@
+% brandstyle.sty — house style (XeLaTeX + fontspec)
+% Fonts loaded by explicit .ttf filename from ./fonts/ (shorthand family names are unreliable).
+\ProvidesPackage{brandstyle}[2026/07/13 house style]
+
+\usepackage{fontspec}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage{ragged2e}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{placeins}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta}
+
+% --- house palette (placeholders: swap for your real brand hex) ---
+\definecolor{ink}{HTML}{15202B}
+\definecolor{accent}{HTML}{2F6F7A}
+\definecolor{accent2}{HTML}{C0662E}
+\definecolor{muted}{HTML}{5B6570}
+
+% --- fonts by explicit path + filename ---
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{Lora}[
+  Path=./fonts/, Extension=.ttf,
+  UprightFont=Lora-Regular, BoldFont=Lora-Bold,
+  ItalicFont=Lora-Italic, BoldItalicFont=Lora-BoldItalic ]
+\newfontfamily\headingfont{Poppins}[
+  Path=./fonts/, Extension=.ttf,
+  UprightFont=Poppins-SemiBold, BoldFont=Poppins-Bold,
+  ItalicFont=Poppins-SemiBoldItalic ]
+\newfontfamily\lightfont{Poppins}[
+  Path=./fonts/, Extension=.ttf, UprightFont=Poppins-Regular ]
+
+% --- text setup ---
+\setstretch{1.08}
+\setlength{\parindent}{1.4em}
+\color{ink}
+
+% --- title (essay title only; no author in the document) ---
+\newcommand{\essaytitle}[1]{%
+  \begin{center}
+    {\headingfont\bfseries\fontsize{19}{23}\selectfont\color{ink} #1\par}
+    \vspace{4pt}
+    {\color{accent}\rule{3.4cm}{1.1pt}}\par
+    \vspace{14pt}
+  \end{center}}
+
+% --- figure captions + data-source note ---
+\captionsetup{font=small,labelfont={bf,color=ink},textfont={color=ink},labelsep=period}
+\newcommand{\sourcenote}[1]{\par\vspace{2pt}{\footnotesize\lightfont\color{muted} #1\par}}
+
+% --- reference list, set off with a rule ---
+\newenvironment{references}{%
+  \par\vspace{14pt}{\color{accent}\rule{\linewidth}{0.7pt}}\par\vspace{4pt}
+  {\headingfont\bfseries\large\color{ink} References}\par\vspace{6pt}
+  \small\setstretch{1.02}\setlength{\parindent}{0pt}
+  \begin{list}{}{%
+     \setlength{\leftmargin}{1.4em}\setlength{\itemindent}{-1.4em}%
+     \setlength{\itemsep}{3.5pt}\setlength{\topsep}{0pt}}%
+}{\end{list}}

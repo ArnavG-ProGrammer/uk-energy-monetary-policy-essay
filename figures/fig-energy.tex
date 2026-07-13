@@ -1,0 +1,32 @@
+% Figure 1 — anchor figure. Verified ONS data only (October 2022 12-month rates).
+% Source: ONS (2022b), Consumer price inflation, UK: October 2022.
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  ybar,
+  width=0.82\linewidth, height=6.2cm,
+  bar width=28pt,
+  ymin=0, ymax=142,
+  ylabel={\small 12-month change (\%)},
+  symbolic x coords={CPI, Electricity, Gas},
+  xtick={CPI, Electricity, Gas},
+  x tick label style={font=\small\lightfont},
+  y tick label style={font=\footnotesize\lightfont},
+  ylabel style={font=\small\lightfont, color=muted},
+  nodes near coords,
+  nodes near coords style={font=\small\lightfont, color=ink},
+  every node near coord/.append style={/pgf/number format/precision=1,/pgf/number format/fixed,/pgf/number format/fixed zerofill},
+  axis lines=left,
+  enlarge x limits=0.28,
+  tick align=outside,
+  axis line style={color=muted},
+]
+\addplot+[draw=none, fill=ink]        coordinates {(CPI,11.1)};
+\addplot+[draw=none, fill=accent]     coordinates {(Electricity,65.7)};
+\addplot+[draw=none, fill=accent2]    coordinates {(Gas,128.9)};
+\end{axis}
+\end{tikzpicture}
+\caption{The energy component of the 2022 shock: 12-month price changes to October 2022. Headline CPI (leftmost) rose 11.1\%; domestic gas and electricity rose several times faster.}
+\sourcenote{Source: ONS (2022b), \textit{Consumer price inflation, UK: October 2022} (released 16 November 2022). All figures are 12-month rates to October 2022.}
+\end{figure}

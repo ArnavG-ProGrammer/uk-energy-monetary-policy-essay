@@ -1,0 +1,19 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+
+# Throwaway compile target (essay.tex is the working file; nb.tex is generated)
+nb.tex
+nb.pdf
+
+# Spot-check renders
+render*.png
+preview*.png
+
+# Keep: essay.pdf (final), *.tex sources, brandstyle.sty, fonts/*.ttf

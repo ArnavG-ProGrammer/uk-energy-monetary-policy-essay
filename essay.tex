@@ -1,0 +1,35 @@
+% essay.tex — WORKING FILE (intentionally no \end{document}; the build appends it to nb.tex).
+% Compile: cp essay.tex nb.tex && printf '\n\\end{document}\n' >> nb.tex && xelatex nb.tex (twice)
+\documentclass[11pt]{article}
+\usepackage{brandstyle}
+
+\begin{document}
+
+\essaytitle{A Promise About Money, Not About Wealth\\[3pt]
+  {\normalsize\lightfont\color{muted} Monetary policy and the UK energy shock}}
+
+% FloatBarrier keeps figures below the title (never floating above it).
+\FloatBarrier
+\input{figures/fig-energy.tex}
+\input{figures/fig-asad.tex}
+
+\input{body.tex}
+
+\begin{references}
+\item Bank of England (2022) \textit{Monetary Policy Summary and minutes of the Monetary Policy Committee meeting ending on 21 September 2022}.
+\item Bank of England (2023) \textit{Bank Rate history and data}; \textit{Monetary Policy Summary, February 2023 and August 2023}.
+\item Bernanke, B.S., Gertler, M. and Watson, M. (1997) `Systematic Monetary Policy and the Effects of Oil Price Shocks', \textit{Brookings Papers on Economic Activity}, 1997(1), pp. 91--157.
+\item Blanchard, O. and Galí, J. (2007a) `Real Wage Rigidities and the New Keynesian Model', \textit{Journal of Money, Credit and Banking}, 39(s1), pp. 35--65.
+\item Blanchard, O.J. and Galí, J. (2007b) `The Macroeconomic Effects of Oil Shocks: Why Are the 2000s So Different from the 1970s?', \textit{NBER Working Paper} No. 13368.
+\item Clarida, R., Galí, J. and Gertler, M. (1999) `The Science of Monetary Policy: A New Keynesian Perspective', \textit{Journal of Economic Literature}, 37(4), pp. 1661--1707.
+\item Coibion, O. and Gorodnichenko, Y. (2015) `Is the Phillips Curve Alive and Well after All? Inflation Expectations and the Missing Disinflation', \textit{American Economic Journal: Macroeconomics}, 7(1), pp. 197--232.
+\item House of Commons Library (2023) \textit{Gas and electricity prices during the `energy crisis' and beyond}, CBP-9714.
+\item Mann, C.L. (2022) `Inflation expectations, inflation persistence, and monetary policy strategy', speech, Bank of England, September 2022.
+\item OBR (2022) \textit{Economic and Fiscal Outlook -- March 2022}. Office for Budget Responsibility.
+\item ONS (2022a) \textit{Energy prices and their effect on households}, 1 February 2022. Office for National Statistics.
+\item ONS (2022b) \textit{Consumer price inflation, UK: October 2022}. Office for National Statistics, released 16 November 2022.
+\item ONS (2023) \textit{Consumer price inflation, historical estimates and recent trends, UK: 1950 to 2022}. Office for National Statistics.
+\item Pill, H. (2022) `Monetary policy: an anchor in challenging times', speech, Bank of England, 12 October 2022.
+\item Reis, R. (2021) `Losing the Inflation Anchor', \textit{Brookings Papers on Economic Activity}, 2021(2), pp. 307--379.
+\item Woodford, M. (2003) \textit{Interest and Prices: Foundations of a Theory of Monetary Policy}. Princeton: Princeton University Press.
+\end{references}

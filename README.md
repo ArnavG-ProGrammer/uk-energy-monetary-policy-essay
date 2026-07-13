@@ -30,6 +30,12 @@ Private working repository. Economics essay prize (Reis-judged).
 - [`verified-data.md`](verified-data.md) — every statistic and citation with exact source; `VERIFY` flags on anything not yet primary-confirmed.
 - [`references.md`](references.md) — the Harvard reference list.
 
+## Build (XeLaTeX)
+- `essay.tex` — working file (intentionally no `\end{document}`), `brandstyle.sty` — house style (Poppins headings / Lora body via explicit `.ttf` paths in `fonts/`).
+- `body.tex` — running prose only (word count is taken over this file). `figures/fig-energy.tex` (verified ONS anchor bar), `figures/fig-asad.tex` (conceptual supply-shock diagram).
+- Compile: `cp essay.tex nb.tex && printf '\n%s\n' '\end{document}' >> nb.tex && xelatex nb.tex` (run twice), then `cp nb.pdf essay.pdf`.
+- Output: `essay.pdf` — 5 pp A4. **Body = 1,386 words** (texcount over `body.tex`, in-text cites included, reference list excluded).
+
 ## Verified so far
 - ONS (2022): CPI +11.1% (12m to Oct 2022); gas +128.9%, electricity +65.7%.
 - OBR (2022): largest fall in real household income since records began (1956-57).
