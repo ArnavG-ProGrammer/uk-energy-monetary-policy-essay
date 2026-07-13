@@ -11,20 +11,20 @@
   ylabel={\small 12-month change (\%)},
   symbolic x coords={CPI, Electricity, Gas},
   xtick={CPI, Electricity, Gas},
-  x tick label style={font=\small\lightfont},
-  y tick label style={font=\footnotesize\lightfont},
-  ylabel style={font=\small\lightfont, color=muted},
+  x tick label style={font=\small\lightfont, color=slate},
+  y tick label style={font=\footnotesize\lightfont, color=slate},
+  ylabel style={font=\small\lightfont, color=slate},
   nodes near coords,
   nodes near coords style={font=\small\lightfont, color=ink},
   every node near coord/.append style={/pgf/number format/precision=1,/pgf/number format/fixed,/pgf/number format/fixed zerofill},
   axis lines=left,
   enlarge x limits=0.28,
   tick align=outside,
-  axis line style={color=muted},
+  axis line style={color=slate},
 ]
-\addplot+[draw=none, fill=ink]        coordinates {(CPI,11.1)};
-\addplot+[draw=none, fill=accent]     coordinates {(Electricity,65.7)};
-\addplot+[draw=none, fill=accent2]    coordinates {(Gas,128.9)};
+\addplot+[draw=none, fill=ink]     coordinates {(CPI,11.1)};
+\addplot+[draw=none, fill=rust]    coordinates {(Electricity,65.7)};
+\addplot+[draw=none, fill=rust]    coordinates {(Gas,128.9)};
 \end{axis}
 \end{tikzpicture}
 \caption{The energy component of the 2022 shock: 12-month price changes to October 2022. Headline CPI (leftmost) rose 11.1\%; domestic gas and electricity rose several times faster.}

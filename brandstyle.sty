@@ -1,6 +1,6 @@
 % brandstyle.sty — house style (XeLaTeX + fontspec)
 % Fonts loaded by explicit .ttf filename from ./fonts/ (shorthand family names are unreliable).
-\ProvidesPackage{brandstyle}[2026/07/13 house style]
+\ProvidesPackage{brandstyle}[2026/07/14 house style]
 
 \usepackage{fontspec}
 \usepackage[a4paper,margin=1in]{geometry}
@@ -16,11 +16,18 @@
 \pgfplotsset{compat=1.18}
 \usetikzlibrary{arrows.meta}
 
-% --- house palette (placeholders: swap for your real brand hex) ---
-\definecolor{ink}{HTML}{15202B}
-\definecolor{accent}{HTML}{2F6F7A}
-\definecolor{accent2}{HTML}{C0662E}
-\definecolor{muted}{HTML}{5B6570}
+% --- house palette ---
+\definecolor{ink}{HTML}{1A1A18}     % body text, warm near-black
+\definecolor{slate}{HTML}{57534E}   % captions, axes, muted text
+\definecolor{cream}{HTML}{FAF7F0}   % warm paper (defined for consistency; page kept white for print)
+\definecolor{sand}{HTML}{F0EADE}    % panel fill (unused in the essay)
+\definecolor{rust}{HTML}{C15F3C}    % signature accent
+\definecolor{teal}{HTML}{2A7E78}
+\definecolor{forest}{HTML}{3E6B4F}
+\definecolor{crimson}{HTML}{A8323E}
+\definecolor{amber}{HTML}{B87C20}
+\definecolor{violet}{HTML}{6C5B9E}
+% Page background left white (no \pagecolor) so it prints clean and examiner-friendly.
 
 % --- fonts by explicit path + filename ---
 \defaultfontfeatures{Ligatures=TeX}
@@ -43,19 +50,19 @@
 % --- title (essay title only; no author in the document) ---
 \newcommand{\essaytitle}[1]{%
   \begin{center}
-    {\headingfont\bfseries\fontsize{19}{23}\selectfont\color{ink} #1\par}
+    {\headingfont\bfseries\fontsize{19}{23}\selectfont\color{rust} #1\par}
     \vspace{4pt}
-    {\color{accent}\rule{3.4cm}{1.1pt}}\par
+    {\color{rust}\rule{3.4cm}{1.1pt}}\par
     \vspace{14pt}
   \end{center}}
 
 % --- figure captions + data-source note ---
-\captionsetup{font=small,labelfont={bf,color=ink},textfont={color=ink},labelsep=period}
-\newcommand{\sourcenote}[1]{\par\vspace{2pt}{\footnotesize\lightfont\color{muted} #1\par}}
+\captionsetup{font=small,labelfont={bf,color=rust},textfont={color=ink},labelsep=period}
+\newcommand{\sourcenote}[1]{\par\vspace{2pt}{\footnotesize\lightfont\color{slate} #1\par}}
 
 % --- reference list, set off with a rule ---
 \newenvironment{references}{%
-  \par\vspace{14pt}{\color{accent}\rule{\linewidth}{0.7pt}}\par\vspace{4pt}
+  \par\vspace{14pt}{\color{rust}\rule{\linewidth}{0.7pt}}\par\vspace{4pt}
   {\headingfont\bfseries\large\color{ink} References}\par\vspace{6pt}
   \small\setstretch{1.02}\setlength{\parindent}{0pt}
   \begin{list}{}{%
