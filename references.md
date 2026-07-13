@@ -12,7 +12,6 @@ primary/reputable source this project. In-essay labels `2007a/2007b` and
 - Blanchard, O.J. and Galí, J. (2007b) 'The Macroeconomic Effects of Oil Shocks: Why Are the 2000s So Different from the 1970s?', *NBER Working Paper* No. 13368. [Book version 2010, Univ. of Chicago Press — `VERIFY chapter pages` if citing that edition.]
 - Clarida, R., Galí, J. and Gertler, M. (1999) 'The Science of Monetary Policy: A New Keynesian Perspective', *Journal of Economic Literature*, 37(4), pp. 1661–1707.
 - Coibion, O. and Gorodnichenko, Y. (2015) 'Is the Phillips Curve Alive and Well after All? Inflation Expectations and the Missing Disinflation', *American Economic Journal: Macroeconomics*, 7(1), pp. 197–232. ✓ (Jan 2015)
-- House of Commons Library (2022) *September 2022 fiscal statement: A summary* (CBP-9624). [sterling record-low reaction to the mini-budget]
 - House of Commons Library (2023) *Gas and electricity prices during the 'energy crisis' and beyond* (CBP-9714).
 - Mann, C.L. (2022) 'Inflation expectations, inflation persistence, and monetary policy strategy', speech, Bank of England, 5 September 2022 (53rd MMF Society conference, University of Kent). ✓
 - OBR (2022) *Economic and Fiscal Outlook – March 2022*. https://obr.uk/
@@ -22,6 +21,7 @@ primary/reputable source this project. In-essay labels `2007a/2007b` and
 - Pill, H. (2022) 'Monetary policy: an anchor in challenging times', speech, Bank of England, 12 October 2022. ✓ (verified via BIS review r221017c)
 - Reis, R. (2021) 'Losing the Inflation Anchor', *Brookings Papers on Economic Activity*, 2021(2), pp. 307–361. ✓ (article proper; discussants' comments run pp. 362–377)
 - Reis, R. (2022) 'The Burst of High Inflation in 2021–22: How and Why Did We Get Here?', *BIS Working Papers*, No. 1060.
+- Reuters (2022) 'Sterling crumbles to record low, dollar soars on UK fiscal angst', 26 September 2022. ✓ (Kevin Buckland; sterling "all-time nadir of $1.0327"; supports the essay's "record low near $1.035")
 - Woodford, M. (2003) *Interest and Prices: Foundations of a Theory of Monetary Policy*. Princeton: Princeton University Press.
 
 _Cited but only in notes (not in the essay body):_
