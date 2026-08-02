@@ -6,7 +6,9 @@ primary/reputable source this project. In-essay labels `2007a/2007b` and
 `2022a/2022b/2022c` disambiguate same-author-same-year works.
 
 - Bank of England (2022) *Monetary Policy Summary and minutes of the Monetary Policy Committee meeting ending on 21 September 2022*.
-- Bank of England (2023) *Bank Rate history* and *Monetary Policy Summary, February 2023 / August 2023*.
+- Bank of England (2023a) *Bank Rate history and data*. [the Dec 2021→Aug 2023 sequence of 14 rises]
+- Bank of England (2023b) *Monetary Policy Summary and minutes ... meeting ending 2 August 2023*. [the final rise to 5.25%]
+- NOTE: the old bundled "Bank of England (2023)" entry (which mixed the rate history + Feb + Aug minutes) was split. The essay only relies on the rate sequence and the Aug peak, so it cites 2023a + 2023b; the Feb 2023 minutes were dropped (nothing in the essay cited them — an orphan). The **submission reference list in `essay.tex` carries full URLs + (Accessed: 14 July 2026)** for every web source.
 - Bernanke, B.S., Gertler, M. and Watson, M. (1997) 'Systematic Monetary Policy and the Effects of Oil Price Shocks', *Brookings Papers on Economic Activity*, 1997(1), pp. 91–157.
 - Blanchard, O. and Galí, J. (2007a) 'Real Wage Rigidities and the New Keynesian Model', *Journal of Money, Credit and Banking*, 39(s1), pp. 35–65.
 - Blanchard, O.J. and Galí, J. (2007b) 'The Macroeconomic Effects of Oil Shocks: Why Are the 2000s So Different from the 1970s?', *NBER Working Paper* No. 13368. [Book version 2010, Univ. of Chicago Press — `VERIFY chapter pages` if citing that edition.]

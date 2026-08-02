@@ -1,30 +1,32 @@
 % Figure 2 — conceptual AS-AD supply-shock diagram (schematic, no data).
+% Monochrome: black axes/lines/text; SRAS' is a black DASHED line so it is
+% distinguishable from the solid SRAS without colour.
 \begin{figure}[t]
 \centering
-\begin{tikzpicture}[>=Stealth, line width=0.9pt]
+\begin{tikzpicture}[>=Stealth, line width=0.9pt, color=black]
   % axes
-  \draw[->, color=slate] (0,0) -- (6.4,0) node[right, font=\small\lightfont, color=slate] {Output};
-  \draw[->, color=slate] (0,0) -- (0,5.8) node[above, font=\small\lightfont, color=slate] {Price level};
+  \draw[->] (0,0) -- (6.4,0) node[right, font=\small] {Output};
+  \draw[->] (0,0) -- (0,5.8) node[above, font=\small] {Price level};
 
-  % AD (through E0 and E1)
-  \draw[color=ink] (1.5,4.64) -- (5.0,1.91) node[below right, font=\small\lightfont, color=ink] {AD};
-  % SRAS0
-  \draw[color=ink] (2.0,1.4) -- (4.8,4.2) node[right, font=\small\lightfont, color=ink] {SRAS};
-  % SRAS1 (shifted up-left: the supply shock)
-  \draw[color=rust] (1.1,2.1) -- (3.9,4.9) node[above left, font=\small\lightfont, color=rust] {SRAS$'$};
+  % AD (through E0 and E1) — solid
+  \draw (1.5,4.64) -- (5.0,1.91) node[below right, font=\small] {AD};
+  % SRAS0 — solid
+  \draw (2.0,1.4) -- (4.8,4.2) node[right, font=\small] {SRAS};
+  % SRAS1 (the supply shock) — DASHED so it reads without colour
+  \draw[dashed] (1.1,2.1) -- (3.9,4.9) node[above left, font=\small] {SRAS$'$};
 
   % shift arrow
-  \draw[->, color=rust, line width=0.7pt] (3.7,2.55) -- (2.85,3.35);
+  \draw[->, line width=0.7pt] (3.7,2.55) -- (2.85,3.35);
 
-  % equilibria
-  \fill[ink] (3.6,3.0) circle (1.7pt) node[above right=1pt, font=\small\lightfont, color=ink] {$E_0$};
-  \fill[ink] (2.7,3.7) circle (1.7pt) node[above right=1pt, font=\small\lightfont, color=ink] {$E_1$};
+  % equilibria — solid black markers
+  \fill (3.6,3.0) circle (1.7pt) node[above right=1pt, font=\small] {$E_0$};
+  \fill (2.7,3.7) circle (1.7pt) node[above right=1pt, font=\small] {$E_1$};
 
-  % guides
-  \draw[dashed, color=slate, line width=0.5pt] (3.6,3.0) -- (3.6,0) node[below, font=\footnotesize\lightfont, color=slate] {$Y_0$};
-  \draw[dashed, color=slate, line width=0.5pt] (3.6,3.0) -- (0,3.0) node[left, font=\footnotesize\lightfont, color=slate] {$P_0$};
-  \draw[dashed, color=slate, line width=0.5pt] (2.7,3.7) -- (2.7,0) node[below, font=\footnotesize\lightfont, color=slate] {$Y_1$};
-  \draw[dashed, color=slate, line width=0.5pt] (2.7,3.7) -- (0,3.7) node[left, font=\footnotesize\lightfont, color=slate] {$P_1$};
+  % guides — thin black dotted (distinct from the dashed SRAS')
+  \draw[dotted, line width=0.6pt] (3.6,3.0) -- (3.6,0) node[below, font=\footnotesize] {$Y_0$};
+  \draw[dotted, line width=0.6pt] (3.6,3.0) -- (0,3.0) node[left, font=\footnotesize] {$P_0$};
+  \draw[dotted, line width=0.6pt] (2.7,3.7) -- (2.7,0) node[below, font=\footnotesize] {$Y_1$};
+  \draw[dotted, line width=0.6pt] (2.7,3.7) -- (0,3.7) node[left, font=\footnotesize] {$P_1$};
 \end{tikzpicture}
-\caption{A negative supply shock. Dearer energy shifts short-run aggregate supply up and left, so the price level rises ($P_0\!\to\!P_1$) while output falls ($Y_0\!\to\!Y_1$). Inflation and output move apart, which is the tradeoff a demand shock does not create.}
+\caption{A negative supply shock. Dearer energy shifts short-run aggregate supply up and left (SRAS to SRAS$'$, dashed), so the price level rises ($P_0\!\to\!P_1$) while output falls ($Y_0\!\to\!Y_1$). Inflation and output move apart, which is the tradeoff a demand shock does not create.}
 \end{figure}

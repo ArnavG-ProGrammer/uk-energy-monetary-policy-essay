@@ -1,9 +1,9 @@
-% brandstyle.sty — house style (XeLaTeX + fontspec)
-% Fonts loaded by explicit .ttf filename from ./fonts/ (shorthand family names are unreliable).
-\ProvidesPackage{brandstyle}[2026/07/14 house style]
+% brandstyle.sty — SUBMISSION style: single colour (black), standard serif, formal brief.
+% Fonts loaded by explicit file from ./fonts/ (shorthand family names are unreliable).
+\ProvidesPackage{brandstyle}[2026/07/14 submission style]
 
 \usepackage{fontspec}
-\usepackage[a4paper,margin=1in]{geometry}
+\usepackage[a4paper,margin=2.5cm]{geometry}
 \usepackage{xcolor}
 \usepackage{setspace}
 \usepackage{microtype}
@@ -16,56 +16,67 @@
 \pgfplotsset{compat=1.18}
 \usetikzlibrary{arrows.meta}
 
-% --- house palette ---
-\definecolor{ink}{HTML}{1A1A18}     % body text, warm near-black
-\definecolor{slate}{HTML}{57534E}   % captions, axes, muted text
-\definecolor{cream}{HTML}{FAF7F0}   % warm paper (defined for consistency; page kept white for print)
-\definecolor{sand}{HTML}{F0EADE}    % panel fill (unused in the essay)
-\definecolor{rust}{HTML}{C15F3C}    % signature accent
-\definecolor{teal}{HTML}{2A7E78}
-\definecolor{forest}{HTML}{3E6B4F}
-\definecolor{crimson}{HTML}{A8323E}
-\definecolor{amber}{HTML}{B87C20}
-\definecolor{violet}{HTML}{6C5B9E}
-% Page background left white (no \pagecolor) so it prints clean and examiner-friendly.
+% --- palette retained for the colour version, but DISABLED for submission ---
+% Submission build is monochrome black on white. Brand accents are commented out
+% so the file stays reusable for the coloured study-guide version.
+% \definecolor{ink}{HTML}{1A1A18}
+% \definecolor{slate}{HTML}{57534E}
+% \definecolor{cream}{HTML}{FAF7F0}
+% \definecolor{sand}{HTML}{F0EADE}
+% \definecolor{rust}{HTML}{C15F3C}
+% \definecolor{teal}{HTML}{2A7E78}
+% \definecolor{forest}{HTML}{3E6B4F}
+% \definecolor{crimson}{HTML}{A8323E}
+% \definecolor{amber}{HTML}{B87C20}
+% \definecolor{violet}{HTML}{6C5B9E}
+% No \pagecolor: white paper. Everything renders pure black for mono-laser legibility.
 
-% --- fonts by explicit path + filename ---
+% --- fonts: standard serif (TeX Gyre Termes, a Times-like face) at all weights ---
 \defaultfontfeatures{Ligatures=TeX}
-\setmainfont{Lora}[
-  Path=./fonts/, Extension=.ttf,
-  UprightFont=Lora-Regular, BoldFont=Lora-Bold,
-  ItalicFont=Lora-Italic, BoldItalicFont=Lora-BoldItalic ]
-\newfontfamily\headingfont{Poppins}[
-  Path=./fonts/, Extension=.ttf,
-  UprightFont=Poppins-SemiBold, BoldFont=Poppins-Bold,
-  ItalicFont=Poppins-SemiBoldItalic ]
-\newfontfamily\lightfont{Poppins}[
-  Path=./fonts/, Extension=.ttf, UprightFont=Poppins-Regular ]
+\setmainfont{TeXGyreTermes}[
+  Path=./fonts/, Extension=.otf,
+  UprightFont=TeXGyreTermes-regular, BoldFont=TeXGyreTermes-bold,
+  ItalicFont=TeXGyreTermes-italic, BoldItalicFont=TeXGyreTermes-bolditalic ]
+% Headings and figure text use the same serif (no separate display face in the submission build).
+\newcommand{\headingfont}{\rmfamily}
+\newcommand{\lightfont}{\rmfamily}
 
-% --- text setup ---
-\setstretch{1.08}
-\setlength{\parindent}{1.4em}
-\color{ink}
+% --- text setup: 12pt body (from \documentclass), 1.5 line spacing, black ---
+\onehalfspacing
+\setlength{\parindent}{1.5em}
+\color{black}
+\pagestyle{plain}   % page number bottom-centre, no running header
 
-% --- title (essay title only; no author in the document) ---
+% --- title (essay title only; no author anywhere in the document) ---
 \newcommand{\essaytitle}[1]{%
   \begin{center}
-    {\headingfont\bfseries\fontsize{19}{23}\selectfont\color{rust} #1\par}
-    \vspace{4pt}
-    {\color{rust}\rule{3.4cm}{1.1pt}}\par
-    \vspace{14pt}
+    {\headingfont\bfseries\fontsize{16}{20}\selectfont #1\par}
+    \vspace{5pt}
+    {\color{black}\rule{3.4cm}{0.4pt}}\par   % thin black hairline
+    \vspace{12pt}
   \end{center}}
 
-% --- figure captions + data-source note ---
-\captionsetup{font=small,labelfont={bf,color=rust},textfont={color=ink},labelsep=period}
-\newcommand{\sourcenote}[1]{\par\vspace{2pt}{\footnotesize\lightfont\color{slate} #1\par}}
+% --- figure captions + data-source note (all black) ---
+\captionsetup{font=small,labelfont=bf,labelsep=period}
+\newcommand{\sourcenote}[1]{\par\vspace{2pt}{\footnotesize #1\par}}
 
-% --- reference list, set off with a rule ---
+% --- reference list, set off with a thin black hairline ---
 \newenvironment{references}{%
-  \par\vspace{14pt}{\color{rust}\rule{\linewidth}{0.7pt}}\par\vspace{4pt}
-  {\headingfont\bfseries\large\color{ink} References}\par\vspace{6pt}
-  \small\setstretch{1.02}\setlength{\parindent}{0pt}
+  \par\vspace{14pt}{\color{black}\rule{\linewidth}{0.4pt}}\par\vspace{4pt}
+  {\headingfont\bfseries\large References}\par\vspace{6pt}
+  \small\setstretch{1.15}\setlength{\parindent}{0pt}
   \begin{list}{}{%
-     \setlength{\leftmargin}{1.4em}\setlength{\itemindent}{-1.4em}%
-     \setlength{\itemsep}{3.5pt}\setlength{\topsep}{0pt}}%
+     \setlength{\leftmargin}{1.5em}\setlength{\itemindent}{-1.5em}%
+     \setlength{\itemsep}{4pt}\setlength{\topsep}{0pt}}%
 }{\end{list}}
+
+% --- hyperref last: blank personal metadata, set neutral title, hide link colouring ---
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdfauthor={},
+  pdftitle={A Promise About Money, Not About Wealth},
+  pdfsubject={Economics essay},
+  pdfkeywords={},
+  pdfcreator={},
+  pdfproducer={}
+}
